@@ -1,0 +1,23 @@
+{
+  "chainId": 99901,
+  "dex": "uniswap-v4",
+  "escrow": "0x969609572Bb1BAdDC7aFb9254C9F5f2407b39f0F",
+  "factory": "0xa2c7fC6DB0CE4727a442cb27D4D3565437e996D4",
+  "feeVault": "0x6Ff9dc9AFEB658E0a333F381F24b62d78a2E9134",
+  "hook": "0x1bfdA8EEBfA7fFF39e36c6797d9D1dbb7216f8ec",
+  "locker": "0x1732E34dDa8F14191579B59B4c55c3363ad8661C",
+  "router": "0x8D470bC0E99CB76CbBBeDCA24a184b162B585E04",
+  "tokenDeployer": "0xe5d1a06f60D804ABB5316BA0D49558a35404256B",
+  "tokenImplementation": "0x566f1C59B2768B1ab84e5Ce407B3DA8b12Ff04dC",
+  "startBlock": 13275827,
+  "deployTxs": [
+    "0x661b0bd967fe710181ff3086456545c4040ce6b0002798b7dea2d1c23ee09b2f",
+    "0x8186245a66f3425b1444f64fdfc8e098597e6c60809c43831b1a724ee1665631",
+    "0xb088997ab5ac7dd60c49122bae8de3ee6b1bb6d642d1cf6f49f459df5f3eab68",
+    "0x97e30286836519ce8fb74f71f1a0e29339f12ae9b16e1fc77fd23b55dcb9d895",
+    "0x84a211c592f9dbcd479f71a545b77b7f50b06636919f536da1a68dd081921e01",
+    "0x3f7548dc05e2ffba44f835deedf1c90461c552a5948f9e0ff5a6bb7f99239d35"
+  ],
+  "verified": "sourcify exact_match (all 8), 2026-11-30",
+  "deployedAt": "2026-11-30"
+}

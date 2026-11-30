@@ -1,0 +1,8 @@
+out/
+cache/
+broadcast/
+.local-gas-*
+.local-anvil.json
+deployments/
+.env
+.DS_Store
